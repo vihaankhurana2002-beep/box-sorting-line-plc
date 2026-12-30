@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "name": "BoxSortingLine",
+    "type": "plc-project"
+  },
+  "data": {
+    "dataTypes": [],
+    "globalVariableLists": [],
+    "pous": [],
+    "configuration": {
+      "resource": {
+        "tasks": [
+          {
+            "name": "task0",
+            "triggering": "Cyclic",
+            "interval": "T#20ms",
+            "priority": 1
+          }
+        ],
+        "instances": [
+          {
+            "name": "instance0",
+            "task": "task0",
+            "program": "main"
+          }
+        ],
+        "globalVariables": []
+      }
+    },
+    "libraries": [],
+    "debugVariables": {
+      "pous": {
+        "main": [
+          "Start_PB",
+          "Stop_OK",
+          "EStop_OK",
+          "Reset_PB",
+          "PE_Entry",
+          "PE_Tall",
+          "PE_Pusher",
+          "Motor",
+          "Pusher",
+          "Lamp_Green",
+          "Lamp_Red",
+          "Count_Tall",
+          "Count_Short",
+          "Count_Total"
+        ]
+      }
+    }
+  }
+}
